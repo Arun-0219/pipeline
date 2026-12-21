@@ -1,2 +1,2 @@
-print(":")
-print("::")
+print("good moring")
+print("good night")
